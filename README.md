@@ -1,4 +1,8 @@
-<img src="assets/banner-black.svg" alt="Phanindra Sai Bollarapu, AI product builder and engineer" width="100%">
+<img src="assets/hero-dots-connect-backwards.jpg" alt="Steve Jobs seen from behind, looking up at a glowing Apple logo at the end of a trail of Apple products, with the line: Dots only connect backwards." width="100%">
+
+<h1>Phanindra Sai Bollarapu</h1>
+
+<h6>AI product builder and engineer: agents, data pipelines, dashboards.</h6>
 
 I build AI products end to end: the PRD, the agent, the pipeline behind it, and the dashboard that shows whether it worked. Most of my work sits where a model has to survive contact with a field organisation of 1,000-plus dealers.
 
