@@ -1,4 +1,4 @@
-<img src="assets/banner.svg?v=4" alt="Phanindra Sai Bollarapu, AI product, engineering and analytics" width="100%">
+<img src="assets/banner-ai-product.svg" alt="Phanindra Sai Bollarapu, AI product, engineering and analytics" width="100%">
 
 I build AI products end to end: the PRD, the agent, the pipeline behind it, and the dashboard that shows whether it worked. Most of my work sits where a model has to survive contact with a field organisation of 1,000-plus dealers.
 
