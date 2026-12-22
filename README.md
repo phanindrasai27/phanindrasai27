@@ -19,7 +19,7 @@ Chat with any public repository. Line-aware chunking with hybrid embedding and s
 ### Also
 
 **[movienotify](https://github.com/phanindrasai27/movienotify)** — watches Chennai showtimes and emails when a film opens in a chosen format. GitHub Actions, no server.\
-**[Vocabulary](https://github.com/phanindrasai27/Vocabulary)** — a word a day on X, written by an LLM, scheduled by Actions.\
-**[LipNet](https://github.com/phanindrasai27/Lip-read-prediction-using-LIpNet-model)** — lip reading trained from scratch, scored by word error rate.
+**[Vocabulary](https://github.com/phanindrasai27/Vocabulary)** — posts a word to X on a schedule, written by an LLM, run by Actions.\
+**[LipNet](https://github.com/phanindrasai27/Lip-read-prediction-using-LIpNet-model)** — lip reading built and trained in TensorFlow, scored by word error rate.
 
-`Python` · `TypeScript` · `SQL` · `PyTorch` · `Next.js` · `Databricks` · `MCP` · `Docker` · `GitHub Actions`
+`Python` · `TypeScript` · `SQL` · `TensorFlow` · `Next.js` · `Databricks` · `MCP` · `Docker` · `GitHub Actions`
