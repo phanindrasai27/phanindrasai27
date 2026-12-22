@@ -2,13 +2,13 @@
   <title>Phanindra Sai Bollarapu</title>
   <defs>
     <radialGradient id="glow" cx="0.82" cy="0.12" r="0.85">
-      <stop offset="0%" stop-color="#C9A227" stop-opacity="0.16"/>
-      <stop offset="50%" stop-color="#C9A227" stop-opacity="0.035"/>
+      <stop offset="0%" stop-color="#C9A227" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#C9A227" stop-opacity="0.03"/>
       <stop offset="100%" stop-color="#C9A227" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#C9A227" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#C9A227" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#D6AE45" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#D6AE45" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
@@ -16,14 +16,14 @@
   <rect width="1200" height="300" fill="url(#glow)"/>
   <rect x="0" y="0" width="1200" height="1" fill="#C9A227" fill-opacity="0.35"/>
 
-  <text x="88" y="142" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="58" fill="#F2ECDF" letter-spacing="0.4">Phanindra Sai Bollarapu</text>
+  <text x="88" y="136" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="58" fill="#F2ECDF" letter-spacing="0.4">Phanindra Sai Bollarapu</text>
 
-  <rect x="88" y="172" width="132" height="2" fill="url(#rule)"/>
+  <rect x="88" y="166" width="132" height="2" fill="url(#rule)"/>
 
-  <text x="88" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#C9A227" letter-spacing="4.6">AI AND DATA ENGINEER</text>
+  <text x="88" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#DCB44C" letter-spacing="3.4">AI AND DATA ENGINEER</text>
 
-  <text x="88" y="252" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8B8B90" letter-spacing="0.5">Retrieval evaluation · agent tooling · data systems</text>
+  <text x="88" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#BDBDC4" letter-spacing="0.3">Retrieval evaluation · agent tooling · data systems</text>
 
-  <path d="M1072 84 l11 15 -11 15 -11 -15 z" fill="none" stroke="#C9A227" stroke-width="1.4" stroke-opacity="0.85"/>
-  <text x="1112" y="252" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#6C6C72" letter-spacing="2.2">CHENNAI, INDIA</text>
+  <path d="M1072 84 l11 15 -11 15 -11 -15 z" fill="none" stroke="#D6AE45" stroke-width="1.4" stroke-opacity="0.9"/>
+  <text x="1112" y="250" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8F8F96" letter-spacing="2">CHENNAI, INDIA</text>
 </svg>
