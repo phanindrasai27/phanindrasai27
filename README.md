@@ -1,4 +1,4 @@
-<img src="assets/banner.svg?v=2" alt="Phanindra Sai Bollarapu, AI and data engineer" width="100%">
+<img src="assets/banner.svg?v=3" alt="Phanindra Sai Bollarapu, AI and data engineer" width="100%">
 
 I build the checks around LLM systems: whether retrieval got worse, whether a review agent catches what a reviewer caught, whether an answer cites the line it came from.
 
